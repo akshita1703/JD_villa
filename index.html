@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JD Villa Vea, Goa | Private 4BHK Luxury Villa</title>
+  <meta name="description" content="JD Villa Vea – a private 4BHK luxury villa in Goa with a private pool, gourmet in-house chef and cozy lounge corners. Escape to paradise." />
+  <meta property="og:title" content="JD Villa Vea, Goa – Escape to Paradise" />
+  <meta property="og:description" content="Private 4BHK luxury villa in Goa with private pool and gourmet chef." />
+  <meta property="og:image" content="assets/images/hero-1.jpg" />
+  <link rel="icon" type="image/png" href="assets/logo/emblem-black.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== Preloader ===== -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <img src="assets/logo/logo-black.png" alt="JD Villa Vea" class="preloader__logo" />
+      <span class="preloader__line"></span>
+    </div>
+  </div>
+
+  <!-- ===== Top bar ===== -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <p class="topbar__status"><span class="dot"></span> Now booking · Christmas &amp; New Year 2026</p>
+      <p class="topbar__mid">Private 4BHK Luxury Villa · Vea, Goa</p>
+      <div class="topbar__links">
+        <a href="#enquire">Guest Information</a>
+        <a href="https://www.instagram.com/jdvillavea/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Header ===== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#top" class="logo" aria-label="JD Villa home">
+        <img src="assets/logo/emblem-black.png" alt="" class="logo__emblem" width="756" height="787" /><img src="assets/logo/wordmark-black.png" alt="JD Villa Vea" class="logo__word" width="691" height="163" />
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Primary">
+        <a href="#villa">The Villa</a>
+        <a href="#spaces">Spaces</a>
+        <a href="#dining">Dining</a>
+        <a href="#experiences">Experiences</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#location">Location</a>
+        <a href="#enquire" class="nav__cta-mobile">Book Your Stay</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="#enquire" class="btn btn--red btn--sm">Book Your Stay</a>
+        <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== Hero slider ===== -->
+    <section class="hero" aria-label="Featured">
+      <div class="hero__slides">
+        <div class="hero__slide is-active" style="background-image:url('assets/images/hero-1.jpg')">
+          <div class="hero__content container">
+            <p class="eyebrow eyebrow--light">Viva de Lujo · Private Villa, Goa</p>
+            <h1 class="hero__title">Escape to<br /><em>Paradise</em></h1>
+            <p class="hero__text">A 4BHK sanctuary of sunlit spaces, a private pool and a gourmet chef at your service.</p>
+            <div class="hero__btns">
+              <a href="#enquire" class="btn btn--red">Reserve Your Dates</a>
+              <a href="#villa" class="btn btn--ghost-light">Discover the Villa</a>
+            </div>
+          </div>
+        </div>
+        <div class="hero__slide" style="background-image:url('assets/images/pool.jpg')">
+          <div class="hero__content container">
+            <p class="eyebrow eyebrow--light">By the Pool</p>
+            <h2 class="hero__title">Where time<br /><em>stands still</em></h2>
+            <p class="hero__text">Slow mornings, golden afternoons and starlit swims, all yours alone.</p>
+            <div class="hero__btns">
+              <a href="#spaces" class="btn btn--red">Explore the Spaces</a>
+            </div>
+          </div>
+        </div>
+        <div class="hero__slide" style="background-image:url('assets/images/dining.jpg')">
+          <div class="hero__content container">
+            <p class="eyebrow eyebrow--light">Gourmet Chef</p>
+            <h2 class="hero__title">Dining, crafted<br /><em>just for you</em></h2>
+            <p class="hero__text">Goan classics and global plates, served wherever the evening takes you.</p>
+            <div class="hero__btns">
+              <a href="#dining" class="btn btn--red">The Dining Experience</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__ui container">
+        <div class="hero__dots" role="tablist" aria-label="Slides">
+          <button class="is-active" aria-label="Slide 1"><span>01</span></button>
+          <button aria-label="Slide 2"><span>02</span></button>
+          <button aria-label="Slide 3"><span>03</span></button>
+        </div>
+        <a href="#villa" class="hero__scroll">Scroll <span></span></a>
+      </div>
+    </section>
+
+    <!-- ===== Booking bar ===== -->
+    <div class="container">
+      <form class="booking" id="bookingBar" aria-label="Check availability">
+        <div class="booking__field">
+          <label for="bbIn">Check-in</label>
+          <input type="date" id="bbIn" required />
+        </div>
+        <div class="booking__field">
+          <label for="bbOut">Check-out</label>
+          <input type="date" id="bbOut" required />
+        </div>
+        <div class="booking__field">
+          <label for="bbGuests">Guests</label>
+          <select id="bbGuests">
+            <option>2 Guests</option><option>4 Guests</option><option selected>6 Guests</option>
+            <option>8 Guests</option><option>10+ Guests</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn--black booking__btn">Check Availability</button>
+      </form>
+    </div>
+
+    <!-- ===== Intro ===== -->
+    <section class="section intro" id="villa">
+      <div class="container intro__grid">
+        <div class="intro__head reveal">
+          <p class="eyebrow">Welcome to JD Villa</p>
+          <h2 class="title">A private world of <em>quiet luxury</em> in the heart of Goa.</h2>
+        </div>
+        <div class="intro__body reveal">
+          <p class="lead">JD Villa Vea is a four-bedroom luxury villa designed for families and friends who want their Goa escape to feel like home, only more beautiful.</p>
+          <p>Sunlit living rooms open onto a private pool. Cozy seating corners invite long conversations. A gourmet chef turns every meal into an occasion. From relaxed holidays to Christmas gatherings and milestone celebrations, every stay is shaped around you.</p>
+          <a href="#spaces" class="link-arrow">Explore the villa <span>→</span></a>
+        </div>
+      </div>
+
+      <div class="container stats reveal">
+        <div class="stat"><span class="stat__num" data-count="4">0</span><span class="stat__label">Luxury Bedrooms</span></div>
+        <div class="stat"><span class="stat__num" data-count="1">0</span><span class="stat__label">Private Pool</span></div>
+        <div class="stat"><span class="stat__num">24<small>/7</small></span><span class="stat__label">Personal Care</span></div>
+        <div class="stat"><span class="stat__num" data-count="2" data-suffix="K+">0</span><span class="stat__label">Instagram Community</span></div>
+      </div>
+    </section>
+
+    <!-- ===== Marquee ===== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Private Pool</span><i>✦</i><span>Gourmet Chef</span><i>✦</i><span>4BHK Luxury</span><i>✦</i><span>Cozy Lounges</span><i>✦</i><span>Celebrations</span><i>✦</i><span>Escape to Paradise</span><i>✦</i>
+        <span>Private Pool</span><i>✦</i><span>Gourmet Chef</span><i>✦</i><span>4BHK Luxury</span><i>✦</i><span>Cozy Lounges</span><i>✦</i><span>Celebrations</span><i>✦</i><span>Escape to Paradise</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ===== Spaces ===== -->
+    <section class="section spaces" id="spaces">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">The Spaces</p>
+            <h2 class="title">It's all here at <em>JD Villa</em></h2>
+          </div>
+          <p class="section-head__text">Every room is designed for comfort, light and togetherness, with private corners when you need them.</p>
+        </div>
+
+        <div class="spaces__grid">
+          <article class="space-card space-card--tall reveal">
+            <img src="assets/images/living.jpg" alt="Bright living lounge with designer seating" loading="lazy" />
+            <div class="space-card__info">
+              <span class="space-card__num">01</span>
+              <h3>The Living Lounge</h3>
+              <p>Double-height light, plush seating and cozy corners made for long conversations.</p>
+            </div>
+          </article>
+          <article class="space-card reveal">
+            <img src="assets/images/bedroom.jpg" alt="Luxury master bedroom" loading="lazy" />
+            <div class="space-card__info">
+              <span class="space-card__num">02</span>
+              <h3>Four Luxury Suites</h3>
+              <p>Calm, generous bedrooms with premium linen.</p>
+            </div>
+          </article>
+          <article class="space-card reveal">
+            <img src="assets/images/pool-2.jpg" alt="Private swimming pool" loading="lazy" />
+            <div class="space-card__info">
+              <span class="space-card__num">03</span>
+              <h3>Private Pool</h3>
+              <p>Your own pool with loungers and evening lights.</p>
+            </div>
+          </article>
+          <article class="space-card reveal">
+            <img src="assets/images/kitchen.jpg" alt="Modern chef's kitchen" loading="lazy" />
+            <div class="space-card__info">
+              <span class="space-card__num">04</span>
+              <h3>Chef's Kitchen</h3>
+              <p>Where your private chef creates the magic.</p>
+            </div>
+          </article>
+          <article class="space-card reveal">
+            <img src="assets/images/exterior.jpg" alt="Modern villa architecture" loading="lazy" />
+            <div class="space-card__info">
+              <span class="space-card__num">05</span>
+              <h3>The Architecture</h3>
+              <p>Clean modern lines framed by tropical green.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Feature band: Dining ===== -->
+    <section class="feature" id="dining">
+      <div class="feature__media reveal">
+        <img src="assets/images/food.jpg" alt="Gourmet dishes prepared by the villa chef" loading="lazy" />
+        <span class="feature__tag">In-house</span>
+      </div>
+      <div class="feature__content reveal">
+        <p class="eyebrow">Gourmet Chef</p>
+        <h2 class="title">Dining, <em>reimagined</em> around your table.</h2>
+        <p>Our in-house chef plans each menu with you, from Goan fish curry and fresh seafood to continental breakfasts and celebration dinners. Dine poolside, in the lounge or under the stars.</p>
+        <ul class="ticks">
+          <li>Personalised menus for every guest</li>
+          <li>Authentic Goan &amp; global cuisine</li>
+          <li>Poolside BBQ &amp; candle-lit dinners</li>
+          <li>Celebration cakes &amp; festive feasts</li>
+        </ul>
+        <a href="#enquire" class="btn btn--black">Plan Your Menu</a>
+      </div>
+    </section>
+
+    <!-- ===== Feature band: Pool (reversed) ===== -->
+    <section class="feature feature--reverse">
+      <div class="feature__media reveal">
+        <img src="assets/images/resort.jpg" alt="Pool deck at dusk with loungers" loading="lazy" />
+        <span class="feature__tag">By the pool</span>
+      </div>
+      <div class="feature__content reveal">
+        <p class="eyebrow">Relax &amp; Unwind</p>
+        <h2 class="title">Slow days, <em>golden</em> evenings.</h2>
+        <p>Morning laps, afternoon naps on the loungers and sunset drinks by the water. With cozy seating corners inside and out, every part of the day has its place.</p>
+        <div class="feature__mini">
+          <div><strong>Private</strong><span>Pool for your group only</span></div>
+          <div><strong>Lounge</strong><span>Indoor &amp; outdoor seating</span></div>
+        </div>
+        <a href="#gallery" class="link-arrow">View the gallery <span>→</span></a>
+      </div>
+    </section>
+
+    <!-- ===== Experiences ===== -->
+    <section class="section experiences" id="experiences">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">What's On</p>
+            <h2 class="title">Moments made at <em>the Villa</em></h2>
+          </div>
+          <a href="https://www.instagram.com/jdvillavea/" target="_blank" rel="noopener" class="btn btn--outline">Follow the Story</a>
+        </div>
+
+        <div class="exp__grid">
+          <a href="#enquire" class="exp-card reveal">
+            <div class="exp-card__img"><img src="assets/images/hero-3.jpg" alt="Villa decorated for festive season" loading="lazy" /></div>
+            <span class="exp-card__label">Festive Season</span>
+            <h3>Christmas at JD Villa</h3>
+            <p>Festive décor, a family feast and Goa's famous Christmas spirit.</p>
+            <span class="exp-card__more">Discover →</span>
+          </a>
+          <a href="#enquire" class="exp-card reveal">
+            <div class="exp-card__img"><img src="assets/images/dining.jpg" alt="Celebration dinner table" loading="lazy" /></div>
+            <span class="exp-card__label">Celebrations</span>
+            <h3>Birthdays &amp; Milestones</h3>
+            <p>Private parties, anniversaries and reunions, styled your way.</p>
+            <span class="exp-card__more">Discover →</span>
+          </a>
+          <a href="https://www.instagram.com/jdvillavea/" target="_blank" rel="noopener" class="exp-card reveal">
+            <div class="exp-card__img"><img src="assets/images/bedroom-2.jpg" alt="Sunlit guest suite" loading="lazy" /></div>
+            <span class="exp-card__label">Client Diaries</span>
+            <h3>Stories from Our Guests</h3>
+            <p>Real stays, real smiles. See how our guests spend their days.</p>
+            <span class="exp-card__more">Discover →</span>
+          </a>
+          <a href="https://www.instagram.com/jdvillavea/" target="_blank" rel="noopener" class="exp-card reveal">
+            <div class="exp-card__img"><img src="assets/images/hero-2.jpg" alt="Villa exterior with pool" loading="lazy" /></div>
+            <span class="exp-card__label">Celeb Diaries</span>
+            <h3>Loved by Celebrities</h3>
+            <p>A favourite hideaway for well-known faces looking for privacy.</p>
+            <span class="exp-card__more">Discover →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Amenities ===== -->
+    <section class="section amenities">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <p class="eyebrow">Amenities</p>
+          <h2 class="title">Everything, <em>thoughtfully</em> included</h2>
+        </div>
+        <div class="amen__grid reveal">
+          <div class="amen"><svg viewBox="0 0 24 24"><path d="M3 18c1.5 0 1.5-1 3-1s1.5 1 3 1 1.5-1 3-1 1.5 1 3 1 1.5-1 3-1 1.5 1 3 1M3 21c1.5 0 1.5-1 3-1s1.5 1 3 1 1.5-1 3-1 1.5 1 3 1 1.5-1 3-1 1.5 1 3 1M8 15V5a2 2 0 0 1 4 0M16 15V5a2 2 0 0 0-4 0M8 9h8"/></svg><span>Private Pool</span></div>
+          <div class="amen"><svg viewBox="0 0 24 24"><path d="M6 13.9V20h12v-6.1M6 14a4 4 0 1 1 1.2-7.8A5 5 0 0 1 16.8 6.2 4 4 0 1 1 18 14H6zM6 17h12"/></svg><span>Gourmet Chef</span></div>
+          <div class="amen"><svg viewBox="0 0 24 24"><path d="M3 18v-7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v7M3 14h18M3 18v2M21 18v2M7 9V6a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v3M12 9V6a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v3"/></svg><span>4 Bedrooms</span></div>
+          <div class="amen"><svg viewBox="0 0 24 24"><path d="M2 9a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0M12 19.5h.01"/></svg><span>High-speed Wi-Fi</span></div>
+          <div class="amen"><svg viewBox="0 0 24 24"><path d="M12 2v20M4.9 4.9l14.2 14.2M2 12h20M4.9 19.1 19.1 4.9"/></svg><span>Air Conditioning</span></div>
+          <div class="amen"><svg viewBox="0 0 24 24"><path d="M5 17h14l-1.5-5h-11L5 17zM7 12l1.5-4h7l1.5 4M6 17v2M18 17v2M8 14.5h.01M16 14.5h.01"/></svg><span>Private Parking</span></div>
+          <div class="amen"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-6 7 6v11M9 21v-6h6v6"/></svg><span>Housekeeping</span></div>
+          <div class="amen"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12zM12 12.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg><span>Near Beaches</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Gallery ===== -->
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Gallery</p>
+            <h2 class="title">A glimpse of <em>paradise</em></h2>
+          </div>
+          <p class="section-head__text">Tap any image to view it full screen.</p>
+        </div>
+        <div class="gallery__grid">
+          <button class="g-item g-item--wide reveal" data-src="assets/images/hero-1.jpg"><img src="assets/images/hero-1.jpg" alt="Villa and pool" loading="lazy" /></button>
+          <button class="g-item reveal" data-src="assets/images/living.jpg"><img src="assets/images/living.jpg" alt="Living room" loading="lazy" /></button>
+          <button class="g-item g-item--tall reveal" data-src="assets/images/bedroom.jpg"><img src="assets/images/bedroom.jpg" alt="Bedroom" loading="lazy" /></button>
+          <button class="g-item reveal" data-src="assets/images/kitchen.jpg"><img src="assets/images/kitchen.jpg" alt="Kitchen" loading="lazy" /></button>
+          <button class="g-item reveal" data-src="assets/images/pool.jpg"><img src="assets/images/pool.jpg" alt="Pool" loading="lazy" /></button>
+          <button class="g-item g-item--wide reveal" data-src="assets/images/resort.jpg"><img src="assets/images/resort.jpg" alt="Pool at night" loading="lazy" /></button>
+          <button class="g-item reveal" data-src="assets/images/food.jpg"><img src="assets/images/food.jpg" alt="Chef's food" loading="lazy" /></button>
+          <button class="g-item g-item--wide reveal" data-src="assets/images/exterior.jpg"><img src="assets/images/exterior.jpg" alt="Villa architecture" loading="lazy" /></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Testimonials ===== -->
+    <section class="section reviews">
+      <div class="container reviews__inner">
+        <p class="eyebrow eyebrow--center">What Our Guests Say</p>
+        <div class="reviews__slider" id="reviews">
+          <blockquote class="review is-active">
+            <p>"The villa was even more beautiful than the pictures. The chef's food was the highlight of our trip. We are already planning our next visit."</p>
+            <cite>Guest Review · Family Holiday</cite>
+          </blockquote>
+          <blockquote class="review">
+            <p>"We celebrated Christmas here with our extended family. The décor, the pool, the food: everything was perfect and so private."</p>
+            <cite>Guest Review · Christmas Stay</cite>
+          </blockquote>
+          <blockquote class="review">
+            <p>"Cozy, stylish and so peaceful. The hosts thought of every detail. The best stay we've had in Goa."</p>
+            <cite>Guest Review · Friends' Getaway</cite>
+          </blockquote>
+        </div>
+        <div class="reviews__nav">
+          <button class="rv-prev" aria-label="Previous review">←</button>
+          <span class="reviews__count"><b id="rvNow">01</b> / 03</span>
+          <button class="rv-next" aria-label="Next review">→</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Location ===== -->
+    <section class="location" id="location">
+      <div class="location__bg" style="background-image:url('assets/images/beach.jpg')"></div>
+      <div class="container location__inner">
+        <div class="location__card reveal">
+          <p class="eyebrow">Location</p>
+          <h2 class="title">Vea, Goa: close to <em>everything</em>, away from it all.</h2>
+          <p>Set in a peaceful pocket of Goa, JD Villa puts sandy beaches, beach shacks, heritage churches and lively markets within easy reach.</p>
+          <ul class="loc-list">
+            <li><span>Golden beaches</span><b>Nearby</b></li>
+            <li><span>Restaurants &amp; cafés</span><b>Nearby</b></li>
+            <li><span>Local markets</span><b>Nearby</b></li>
+            <li><span>Goa airport</span><b>By road</b></li>
+          </ul>
+          <a href="https://www.google.com/maps/search/?api=1&query=JD+Villa+Vea+Goa" target="_blank" rel="noopener" class="btn btn--black">Get Directions</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Instagram ===== -->
+    <section class="section insta">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <p class="eyebrow">@jdvillavea</p>
+          <h2 class="title">Follow the <em>journey</em></h2>
+        </div>
+        <div class="insta__grid reveal">
+          <a href="https://www.instagram.com/jdvillavea/" target="_blank" rel="noopener"><img src="assets/images/hero-1.jpg" alt="" loading="lazy" /></a>
+          <a href="https://www.instagram.com/jdvillavea/" target="_blank" rel="noopener"><img src="assets/images/living.jpg" alt="" loading="lazy" /></a>
+          <a href="https://www.instagram.com/jdvillavea/" target="_blank" rel="noopener"><img src="assets/images/pool-2.jpg" alt="" loading="lazy" /></a>
+          <a href="https://www.instagram.com/jdvillavea/" target="_blank" rel="noopener"><img src="assets/images/food.jpg" alt="" loading="lazy" /></a>
+          <a href="https://www.instagram.com/jdvillavea/" target="_blank" rel="noopener"><img src="assets/images/bedroom-2.jpg" alt="" loading="lazy" /></a>
+          <a href="https://www.instagram.com/jdvillavea/" target="_blank" rel="noopener"><img src="assets/images/beach.jpg" alt="" loading="lazy" /></a>
+        </div>
+        <div class="center"><a href="https://www.instagram.com/jdvillavea/" target="_blank" rel="noopener" class="btn btn--outline">Follow on Instagram</a></div>
+      </div>
+    </section>
+
+    <!-- ===== Enquire ===== -->
+    <section class="section enquire" id="enquire">
+      <div class="container enquire__grid">
+        <div class="enquire__info reveal">
+          <p class="eyebrow eyebrow--light">Reservations</p>
+          <h2 class="title title--light">Begin your <em>escape</em>.</h2>
+          <p>Tell us your dates and group size. We'll reply on WhatsApp with availability and a tailored quote.</p>
+          <div class="enquire__contact">
+            <div><span>WhatsApp / Call</span><a href="#" class="js-phone">+91 00000 00000</a></div>
+            <div><span>Instagram</span><a href="https://www.instagram.com/jdvillavea/" target="_blank" rel="noopener">@jdvillavea</a></div>
+            <div><span>Location</span><p>Vea, Goa, India</p></div>
+          </div>
+        </div>
+
+        <form class="enquire__form reveal" id="enquireForm" novalidate>
+          <div class="f-row">
+            <div class="f-field"><label for="fName">Full Name</label><input id="fName" type="text" required placeholder="Your name" /></div>
+            <div class="f-field"><label for="fPhone">Phone</label><input id="fPhone" type="tel" required placeholder="+91" /></div>
+          </div>
+          <div class="f-row">
+            <div class="f-field"><label for="fIn">Check-in</label><input id="fIn" type="date" required /></div>
+            <div class="f-field"><label for="fOut">Check-out</label><input id="fOut" type="date" required /></div>
+          </div>
+          <div class="f-row">
+            <div class="f-field"><label for="fGuests">Guests</label>
+              <select id="fGuests"><option>2</option><option>4</option><option selected>6</option><option>8</option><option>10+</option></select>
+            </div>
+            <div class="f-field"><label for="fOcc">Occasion</label>
+              <select id="fOcc"><option>Holiday</option><option>Birthday</option><option>Anniversary</option><option>Christmas / New Year</option><option>Corporate Retreat</option><option>Other</option></select>
+            </div>
+          </div>
+          <div class="f-field"><label for="fMsg">Message</label><textarea id="fMsg" rows="3" placeholder="Any special requests?"></textarea></div>
+          <button type="submit" class="btn btn--red btn--block">Send Enquiry on WhatsApp</button>
+          <p class="f-note" id="formNote" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container footer__top">
+      <div class="footer__brand">
+        <a href="#top" class="logo logo--light" aria-label="JD Villa home"><img src="assets/logo/logo-white.png" alt="JD Villa Vea" class="logo__stack" width="760" height="983" /></a>
+        <p>A private 4BHK luxury villa in Goa. Escape to paradise.</p>
+        <div class="socials">
+          <a href="https://www.instagram.com/jdvillavea/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg></a>
+          <a href="#" class="js-wa" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4l-4.5 1.1z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.5-2-1-1 1c-1-.5-2-1.5-2.5-2.5l1-1-1-2L9.5 8"/></svg></a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4>Explore</h4>
+        <a href="#villa">The Villa</a><a href="#spaces">Spaces</a><a href="#dining">Dining</a><a href="#experiences">Experiences</a>
+      </div>
+      <div class="footer__col">
+        <h4>Guests</h4>
+        <a href="#gallery">Gallery</a><a href="#location">Location</a><a href="#enquire">Reservations</a><a href="#enquire">Guest Information</a>
+      </div>
+      <div class="footer__col">
+        <h4>Stay Updated</h4>
+        <p>Offers, festive packages and news from the villa.</p>
+        <form class="newsletter" id="newsletter">
+          <input type="email" placeholder="Your email" aria-label="Email" required />
+          <button type="submit" aria-label="Subscribe">→</button>
+        </form>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>© <span id="year">2026</span> JD Villa Vea, Goa. All rights reserved.</p>
+      <p>Check-in 2 PM · Check-out 11 AM</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="#" class="wa-float js-wa" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4l-4.5 1.1z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.5-2-1-1 1c-1-.5-2-1.5-2.5-2.5l1-1-1-2L9.5 8"/></svg>
+  </a>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox__close" aria-label="Close">✕</button>
+    <button class="lightbox__prev" aria-label="Previous">←</button>
+    <img src="" alt="" />
+    <button class="lightbox__next" aria-label="Next">→</button>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
