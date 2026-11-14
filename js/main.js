@@ -13,7 +13,10 @@ document.addEventListener("DOMContentLoaded", () => {
   const $$ = (s, c = document) => [...c.querySelectorAll(s)];
 
   /* ---------- Preloader ---------- */
-  const hidePreloader = () => $("#preloader")?.classList.add("is-done");
+  const hidePreloader = () => {
+    $("#preloader")?.classList.add("is-done");
+    document.body.classList.add("is-loaded"); // starts the hero intro animation
+  };
   window.addEventListener("load", () => setTimeout(hidePreloader, 900));
   setTimeout(hidePreloader, 3500); // safety
 
@@ -170,7 +173,8 @@ document.addEventListener("DOMContentLoaded", () => {
     const g = $("#bbGuests").value.replace(/\D+$/, "").replace(" Guests", "").trim();
     const opt = [...$("#fGuests").options].find(o => g.startsWith(o.value.replace("+", "")));
     if (opt) $("#fGuests").value = opt.value;
-    $("#enquire").scrollIntoView({ behavior: "smooth" });
+    if (window.lenis) window.lenis.scrollTo($("#enquire"), { offset: -90, duration: 1.6 });
+    else $("#enquire").scrollIntoView({ behavior: "smooth" });
     setTimeout(() => $("#fName").focus({ preventScroll: true }), 700);
   });
 
