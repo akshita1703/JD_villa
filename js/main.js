@@ -115,12 +115,14 @@ document.addEventListener("DOMContentLoaded", () => {
   rvPlay();
 
   /* ---------- Gallery lightbox ---------- */
-  const lb = $("#lightbox"), lbImg = $("img", lb), items = $$(".g-item");
-  let lbIndex = 0;
+  // Each group opens in the lightbox; arrows browse within that group
+  const lb = $("#lightbox"), lbImg = $("img", lb);
+  const lbGroups = [$$(".g-item"), $$(".space-card"), $$(".feature__media")];
+  let items = lbGroups[0], lbIndex = 0;
   const openLb = i => {
     lbIndex = (i + items.length) % items.length;
     const img = $("img", items[lbIndex]);
-    lbImg.src = items[lbIndex].dataset.src; lbImg.alt = img.alt;
+    lbImg.src = items[lbIndex].dataset.src || img.getAttribute("src"); lbImg.alt = img.alt;
     lb.classList.add("is-open"); lb.setAttribute("aria-hidden", "false");
     document.body.classList.add("no-scroll");
   };
@@ -128,7 +130,7 @@ document.addEventListener("DOMContentLoaded", () => {
     lb.classList.remove("is-open"); lb.setAttribute("aria-hidden", "true");
     document.body.classList.remove("no-scroll");
   };
-  items.forEach((it, i) => it.addEventListener("click", () => openLb(i)));
+  lbGroups.forEach(group => group.forEach((it, i) => it.addEventListener("click", () => { items = group; openLb(i); })));
   $(".lightbox__close", lb).addEventListener("click", closeLb);
   $(".lightbox__prev", lb).addEventListener("click", () => openLb(lbIndex - 1));
   $(".lightbox__next", lb).addEventListener("click", () => openLb(lbIndex + 1));

@@ -573,3 +573,6 @@ body:not(.is-loaded) .hero__slide.is-active::before { transform: scale(1.15); }
   .hero__title .w__i { transform: none; }
   body:not(.is-loaded) .hero .hero__content > * { opacity: 1; transform: none; }
 }
+
+/* Photos that open in the lightbox */
+.space-card, .feature__media { cursor: zoom-in; }

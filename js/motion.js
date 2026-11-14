@@ -189,12 +189,18 @@ document.addEventListener("DOMContentLoaded", () => {
     });
     document.addEventListener("mouseleave", () => document.body.classList.remove("cursor-on"));
 
-    const viewTargets = ".g-item, .space-card, .exp-card, .insta__grid a, .feature__media";
+    // Label matches what a click does: photos open the lightbox, cards follow their link
+    const label = $(".cursor__label", cursor);
+    const zoomTargets = ".g-item, .space-card, .feature__media";
+    const linkCards = ".exp-card, .insta__grid a";
     document.addEventListener("mouseover", e => {
-      const view = e.target.closest(viewTargets);
+      const zoom = e.target.closest(zoomTargets);
+      const card = !zoom && e.target.closest(linkCards);
       const link = e.target.closest("a, button, select, input, textarea, label");
-      cursor.classList.toggle("is-view", !!view);
-      cursor.classList.toggle("is-link", !view && !!link);
+      if (zoom) label.textContent = "View";
+      else if (card) label.textContent = card.closest(".insta__grid") ? "Follow" : "Explore";
+      cursor.classList.toggle("is-view", !!(zoom || card));
+      cursor.classList.toggle("is-link", !zoom && !card && !!link);
     });
   }
 
