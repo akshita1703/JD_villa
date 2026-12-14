@@ -4,8 +4,8 @@
 
 /* ---- EDIT THESE: your contact details ---- */
 const CONFIG = {
-  whatsapp: "910000000000",          // Country code + number, digits only (e.g. 919876543210)
-  phoneDisplay: "+91 00000 00000",   // How the number is shown on the site
+  whatsapp: "919431172063",          // Country code + number, digits only (e.g. 919876543210)
+  phoneDisplay: "+91 94311 72063",   // How the number is shown on the site
 };
 
 document.addEventListener("DOMContentLoaded", () => {
